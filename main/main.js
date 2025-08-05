@@ -7,6 +7,7 @@
  * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
  */
 /******/ (() => { // webpackBootstrap
+/******/ 	"use strict";
 /******/ 	var __webpack_modules__ = ({
 
 /***/ "./src/index.js":
@@ -15,8 +16,7 @@
   \**********************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
-"use strict";
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _mainProject_script__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./mainProject/script */ \"./src/mainProject/script.js\");\n/* harmony import */ var _mainProject_script__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_mainProject_script__WEBPACK_IMPORTED_MODULE_0__);\n\n\n//# sourceURL=webpack://object-reflection-proxy/./src/index.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _mainProject_script__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./mainProject/script */ \"./src/mainProject/script.js\");\n\n\n//# sourceURL=webpack://object-reflection-proxy/./src/index.js?\n}");
 
 /***/ }),
 
@@ -24,9 +24,9 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _ma
 /*!***********************************!*\
   !*** ./src/mainProject/script.js ***!
   \***********************************/
-/***/ (() => {
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
-eval("{const obj = {name: 'мечник', \r\n    health: 10, \r\n    level: 2, \r\n    attack: 80, \r\n    defence: 40\r\n}\r\nfunction orderByProps(obj, array) {\r\n    const returnArray = [];\r\n    let object = {...obj};\r\n    for (let i = 0;i < array.length;i++) {\r\n        if (object.hasOwnProperty(`${array[i]}`)) {\r\n            returnArray.push({\"key\": `${array[i]}`, \"value\": object[array[i]]});\r\n            delete object[array[i]];\r\n        }\r\n    }\r\n    let keyAlf = []\r\n    for (key in object) {\r\n        keyAlf.push(key)\r\n    }\r\n    keyAlf.sort();\r\n    keyAlf.forEach((elem) => {\r\n        returnArray.push({\"key\": elem, \"value\": object[elem]});\r\n    })\r\n    return returnArray\r\n}\r\nconsole.log(orderByProps(obj, [\"name\", \"level\"]))\n\n//# sourceURL=webpack://object-reflection-proxy/./src/mainProject/script.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (/* binding */ orderByProps)\n/* harmony export */ });\nconst obj = {name: 'мечник', \r\n    health: 10, \r\n    level: 2, \r\n    attack: 80, \r\n    defence: 40\r\n}\r\nfunction orderByProps(obj, array) {\r\n    const returnArray = [];\r\n    let object = {...obj};\r\n    for (let i = 0;i < array.length;i++) {\r\n        if (object.hasOwnProperty(`${array[i]}`)) {\r\n            returnArray.push({\"key\": `${array[i]}`, \"value\": object[array[i]]});\r\n            delete object[array[i]];\r\n        }\r\n    }\r\n    let keyAlf = []\r\n    for (key in object) {\r\n        keyAlf.push(key)\r\n    }\r\n    keyAlf.sort();\r\n    keyAlf.forEach((elem) => {\r\n        returnArray.push({\"key\": elem, \"value\": object[elem]});\r\n    })\r\n    return returnArray\r\n}\r\nconsole.log(orderByProps(obj, [\"name\", \"level\"]))\n\n//# sourceURL=webpack://object-reflection-proxy/./src/mainProject/script.js?\n}");
 
 /***/ })
 
@@ -57,18 +57,6 @@ eval("{const obj = {name: 'мечник', \r\n    health: 10, \r\n    level: 2, 
 /******/ 	}
 /******/ 	
 /************************************************************************/
-/******/ 	/* webpack/runtime/compat get default export */
-/******/ 	(() => {
-/******/ 		// getDefaultExport function for compatibility with non-harmony modules
-/******/ 		__webpack_require__.n = (module) => {
-/******/ 			var getter = module && module.__esModule ?
-/******/ 				() => (module['default']) :
-/******/ 				() => (module);
-/******/ 			__webpack_require__.d(getter, { a: getter });
-/******/ 			return getter;
-/******/ 		};
-/******/ 	})();
-/******/ 	
 /******/ 	/* webpack/runtime/define property getters */
 /******/ 	(() => {
 /******/ 		// define getter functions for harmony exports

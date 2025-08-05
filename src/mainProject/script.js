@@ -4,7 +4,7 @@ const obj = {name: 'мечник',
     attack: 80, 
     defence: 40
 }
-function orderByProps(obj, array) {
+export default function orderByProps(obj, array) {
     const returnArray = [];
     let object = {...obj};
     for (let i = 0;i < array.length;i++) {
